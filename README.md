@@ -4,7 +4,14 @@
 
 **Project dashboard:** [Repository](https://github.com/NJ108-cell/meta-ads-mcp) · [Issues](https://github.com/NJ108-cell/meta-ads-mcp/issues) · [Releases](https://github.com/NJ108-cell/meta-ads-mcp/releases)
 
-[Overview](#overview) · [Features](#features) · [Technology stack](#technology-stack) · [Getting started](#getting-started) · [Usage](#usage) · [Contributing](#contributing) · [Detailed documentation](#detailed-documentation)
+<table><tr><td><strong>META ADS / MCP CONNECTOR</strong><br>A Model Context Protocol integration that makes Meta Ads capabilities available through a connected assistant workflow.</td><td align="right"><code>CLIENT</code> ↔ <code>MCP</code> ↔ <code>ADS</code></td></tr></table>
+
+<details><summary>Open the connector guide</summary>
+
+[Overview](#overview) · [Features](#features) · [Setup](#getting-started)
+
+</details>
+
 
 ## Overview
 
